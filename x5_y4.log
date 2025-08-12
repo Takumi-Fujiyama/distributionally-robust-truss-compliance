@@ -1,0 +1,1692 @@
+{関数または変数 'plot_sample_figure_2_dist' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 70)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',70,0)">行 70</a>)
+plot_sample_figure_2_dist(ndt, n2dt, vec_f, applied_nodes, mu2, mu3, plot_x_range, plot_y_range)
+} 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+min_worst_CVaR
+
+min_worst_CVaR =
+
+  163.7189
+
+max_worst_CVaR
+
+max_worst_CVaR =
+
+  197.4762
+
+opt_val_min_worst_CVaR
+
+opt_val_min_worst_CVaR =
+
+  143.5977
+
+opt_val_max_worst_CVaR
+
+opt_val_max_worst_CVaR =
+
+   96.0631
+
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+{インデックスが配列要素数を超えています。インデックスは 1 を超えてはなりません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('draw_cs', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\draw_cs.m', 22)" style="font-weight:bold">draw_cs</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\draw_cs.m',22,0)">行 22</a>)
+    if af(i) > 1.0*10^(-4)
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 116)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',116,0)">行 116</a>)
+    draw_cs(coord_x, irr, opt_x);
+} 
+opt_x_min_worst_CVaR
+
+opt_x_min_worst_CVaR =
+
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+   14.6108
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+   13.7540
+    0.0000
+    2.9222
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+   13.7540
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+    0.0000
+   19.5764
+   19.5764
+   19.5764
+   19.5764
+   19.5764
+
+draw_cs(coord_x, irr, opt_x_min_worst_CVaR);
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+{関数または変数 'tau' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 107)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',107,0)">行 107</a>)
+[opt_val_min_worst_CVaR, min_worst_CVaR, opt_x_min_worst_CVaR] = calc_min_worst_CVaR_uniform_kernel_problem_30(nm, ndt, vec_f, w_0, tau, h, coeff_q, gamma, matH, dll, params);
+} 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+{関数または変数 'Pareto_opt_set' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 118)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',118,0)">行 118</a>)
+    Pareto_opt_set = [Pareto_opt_set, opt_sol];
+} 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+figure;
+scatter(Pareto_front(2,:), Pareto_front(1,:), [], Pareto_front(2,:), 'filled')
+xlim([153.5, 162]);
+ylim([90, 96]);
+set(gca,'FontName','Times');
+set(gca,'FontSize',14);
+set(gcf,'renderer','painters');
+axis equal;
+xlabel('Worst CVaR (J)', 'Interpreter', 'latex');
+ylabel('Worst expected value (J)', 'Interpreter', 'latex');
+figure;
+scatter(Pareto_front(2,:), Pareto_front(1,:), [], Pareto_front(2,:), 'filled')
+% xlim([153.5, 162]);
+% ylim([90, 96]);
+set(gca,'FontName','Times');
+set(gca,'FontSize',14);
+set(gcf,'renderer','painters');
+axis equal;
+xlabel('Worst CVaR (J)', 'Interpreter', 'latex');
+ylabel('Worst expected value (J)', 'Interpreter', 'latex');
+igure;
+{関数または変数 'igure' が認識されません。
+} 
+figure;figure;
+scatter(Pareto_front(2,:), Pareto_front(1,:), [], Pareto_front(2,:), 'filled')
+% xlim([153.5, 162]);
+% ylim([90, 96]);
+set(gca,'FontName','Times');
+set(gca,'FontSize',14);
+set(gcf,'renderer','painters');
+axis equal;
+xlabel('Worst CVaR (J)', 'Interpreter', 'latex');
+ylabel('Worst expected value (J)', 'Interpreter', 'latex');
+pf3 = Pareto_front;
+figure;
+plot(pf3(2,:), pf3(1,:), 'o', ...
+     'MarkerSize',5,'MarkerFaceColor','#0072BD','MarkerEdgeColor','#0072BD'); hold on
+% plot(pf4(2,:), pf4(1,:), 's', ...
+%      'MarkerSize',5,'MarkerFaceColor','#D95319','MarkerEdgeColor','#D95319');
+% plot(pf5(2,:), pf5(1,:), 'v', ...
+%      'MarkerSize',5,'MarkerFaceColor','#EDB120','MarkerEdgeColor','#EDB120');
+
+xlim([min(pf3(2,:))-2, max(pf3(2,:))+2]);
+ylim([min(pf3(1,:))-2, max(pf5(1,:))+2]);
+{関数または変数 'pf5' が認識されません。
+} 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+{処理は途中で終了しました <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_end')" style="font-weight:bold">cvx_end</a>
+
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('semidefinite', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\semidefinite.m', 89)" style="font-weight:bold">semidefinite</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\semidefinite.m',89,0)">行 89</a>)
+cvx_end
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('rotated_lorentz', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\rotated_lorentz.m', 93)" style="font-weight:bold">rotated_lorentz</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\rotated_lorentz.m',93,0)">行 93</a>)
+    cone = semidefinite( [ 2, 2, sx ] );
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('solve_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\solve_uniform_kernel_problem_30.m', 36)" style="font-weight:bold">solve_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\solve_uniform_kernel_problem_30.m',36,0)">行 36</a>)
+            {coeff_q(k) * opt_q(k,i), opt_b(k,i), opt_x(k)} == rotated_lorentz(1);         % 10
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 137)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',137,0)">行 137</a>)
+        [opt_val, opt_sol, ~] = solve_uniform_kernel_problem_30(nm, ndt, vec_f, w_0, tau, h, coeff_q, gamma, nu/10, matH, dll, params);
+} 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m', 28)" style="font-weight:bold">cvxprob</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m',28,0)">行 28</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_begin', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m', 41)" style="font-weight:bold">cvx_begin</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m',41,0)">行 41</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_min_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m', 3)" style="font-weight:bold">calc_min_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m',3,0)">行 3</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 129)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',129,0)">行 129</a>) 内] 
+{処理は途中で終了しました <a href="matlab:matlab.internal.language.introspective.errorDocCallback('variable')" style="font-weight:bold">variable</a>
+
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('semidefinite', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\semidefinite.m', 71)" style="font-weight:bold">semidefinite</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\semidefinite.m',71,0)">行 71</a>)
+       variable x( sz ) symmetric
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('rotated_lorentz', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\rotated_lorentz.m', 93)" style="font-weight:bold">rotated_lorentz</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\rotated_lorentz.m',93,0)">行 93</a>)
+    cone = semidefinite( [ 2, 2, sx ] );
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('solve_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\solve_uniform_kernel_problem_30.m', 36)" style="font-weight:bold">solve_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\solve_uniform_kernel_problem_30.m',36,0)">行 36</a>)
+            {coeff_q(k) * opt_q(k,i), opt_b(k,i), opt_x(k)} == rotated_lorentz(1);         % 10
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 137)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',137,0)">行 137</a>)
+        [opt_val, opt_sol, ~] = solve_uniform_kernel_problem_30(nm, ndt, vec_f, w_0, tau, h, coeff_q, gamma, nu/10, matH, dll, params);
+} 
+opt_val
+{関数または変数 'opt_val' が認識されません。
+} 
+min_worst_CVaR
+
+min_worst_CVaR =
+
+  163.7189
+
+max_worst_CVaR
+
+max_worst_CVaR =
+
+  197.4762
+
+seq
+
+seq =
+
+  1 列から 9 列
+
+  164.0000  166.5000  169.0000  171.5000  174.0000  176.5000  179.0000  181.5000  184.0000
+
+  10 列から 14 列
+
+  186.5000  189.0000  191.5000  194.0000  196.5000
+
+step = 2.5;
+
+k1 = floor(min_worst_CVaR/step) + 1;   % minより大きい最初の倍数
+k2 = ceil( max_worst_CVaR/step) - 1;   % maxより小さい最後の倍数
+
+if k1 <= k2
+    seq = (k1:k2) * step;
+    seq = round(seq, 4);               % 浮動小数の誤差対策（任意）
+else
+    seq = [];                          % 条件を満たす値が無ければ空
+end
+seq
+
+seq =
+
+  1 列から 9 列
+
+  165.0000  167.5000  170.0000  172.5000  175.0000  177.5000  180.0000  182.5000  185.0000
+
+  10 列から 13 列
+
+  187.5000  190.0000  192.5000  195.0000
+
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m', 28)" style="font-weight:bold">cvxprob</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m',28,0)">行 28</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_begin', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m', 41)" style="font-weight:bold">cvx_begin</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m',41,0)">行 41</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_min_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m', 3)" style="font-weight:bold">calc_min_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m',3,0)">行 3</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 129)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',129,0)">行 129</a>) 内] 
+{関数または変数 'step' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 136)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',136,0)">行 136</a>)
+    k1 = floor(min_worst_CVaR/step) + 1;
+} 
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+
+Pareto_opt_point =
+
+  104.3944
+  165.0000
+
+nu = 165
+
+Pareto_opt_point =
+
+  102.7784
+  167.5000
+
+nu = 167.5
+
+Pareto_opt_point =
+
+  101.5767
+  170.0000
+
+nu = 170
+
+Pareto_opt_point =
+
+  100.5577
+  172.5000
+
+nu = 172.5
+
+Pareto_opt_point =
+
+   99.6690
+  175.0000
+
+nu = 175
+
+Pareto_opt_point =
+
+   98.8950
+  177.5000
+
+nu = 177.5
+
+Pareto_opt_point =
+
+   98.2230
+  180.0000
+
+nu = 180
+
+Pareto_opt_point =
+
+   97.6422
+  182.5000
+
+nu = 182.5
+
+Pareto_opt_point =
+
+   97.1451
+  185.0000
+
+nu = 185
+
+Pareto_opt_point =
+
+   96.7332
+  187.5000
+
+nu = 187.5
+
+Pareto_opt_point =
+
+   96.4158
+  190.0000
+
+nu = 190
+
+Pareto_opt_point =
+
+   96.2101
+  192.5000
+
+nu = 192.5
+
+Pareto_opt_point =
+
+   96.0975
+  195.0000
+
+nu = 195
+{処理は途中で終了しました <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxtuple/cvx_collapse')" style="font-weight:bold">cvxtuple/cvx_collapse</a>
+
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob/newcnstr', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\newcnstr.m', 54)" style="font-weight:bold">cvxprob/newcnstr</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\newcnstr.m',54,0)">行 54</a>)
+    y = cvx_collapse( y, false, true );
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxtuple/eq', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxtuple\eq.m', 3)" style="font-weight:bold"> == </a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxtuple\eq.m',3,0)">行 3</a>)
+b = newcnstr( evalin( 'caller', 'cvx_problem', '[]' ), x, y, '==' );
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_max_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_max_worst_CVaR_uniform_kernel_problem_30.m', 37)" style="font-weight:bold">calc_max_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_max_worst_CVaR_uniform_kernel_problem_30.m',37,0)">行 37</a>)
+            {coeff_q(k) * opt_q(k,i), opt_b(k,i), opt_x(k)} == rotated_lorentz(1);                        % 10
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 131)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',131,0)">行 131</a>)
+    [opt_val_max_worst_CVaR, max_worst_CVaR, opt_x_max_worst_CVaR] = calc_max_worst_CVaR_uniform_kernel_problem_30(nm, ndt, vec_f, w_0, tau, h, coeff_q, gamma, matH, dll, params);
+} 
+Pareto_front = [Pareto_front, [opt_val_max_worst_CVaR; max_worst_CVaR]];
+
+Pareto_opt_set = [Pareto_opt_set, opt_x_max_worst_CVaR];
+Pareto_front
+
+Pareto_front =
+
+  1 列から 9 列
+
+  104.3944  102.7784  101.5767  100.5577   99.6690   98.8950   98.2230   97.6422   97.1451
+  165.0000  167.5000  170.0000  172.5000  175.0000  177.5000  180.0000  182.5000  185.0000
+
+  10 列から 15 列
+
+   96.7332   96.4158   96.2101   96.0975   96.0631   96.0631
+  187.5000  190.0000  192.5000  195.0000  197.4762  197.4762
+
+Pareto_front = Pareto_front(:, 14)
+
+Pareto_front =
+
+   96.0631
+  197.4762
+
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m', 28)" style="font-weight:bold">cvxprob</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m',28,0)">行 28</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_begin', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m', 41)" style="font-weight:bold">cvx_begin</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m',41,0)">行 41</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_min_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m', 3)" style="font-weight:bold">calc_min_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m',3,0)">行 3</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 130)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',130,0)">行 130</a>) 内] 
+
+Pareto_opt_point =
+
+  104.3944
+  165.0000
+
+nu = 165
+
+Pareto_opt_point =
+
+  102.7784
+  167.5000
+
+nu = 167.5
+
+Pareto_opt_point =
+
+  101.5767
+  170.0000
+
+nu = 170
+
+Pareto_opt_point =
+
+  100.5577
+  172.5000
+
+nu = 172.5
+
+Pareto_opt_point =
+
+   99.6690
+  175.0000
+
+nu = 175
+
+Pareto_opt_point =
+
+   98.8950
+  177.5000
+
+nu = 177.5
+
+Pareto_opt_point =
+
+   98.2230
+  180.0000
+
+nu = 180
+
+Pareto_opt_point =
+
+   97.6422
+  182.5000
+
+nu = 182.5
+
+Pareto_opt_point =
+
+   97.1451
+  185.0000
+
+nu = 185
+
+Pareto_opt_point =
+
+   96.7332
+  187.5000
+
+nu = 187.5
+
+Pareto_opt_point =
+
+   96.4158
+  190.0000
+
+nu = 190
+
+Pareto_opt_point =
+
+   96.2101
+  192.5000
+
+nu = 192.5
+
+Pareto_opt_point =
+
+   96.0975
+  195.0000
+
+nu = 195
+{次を使用中のエラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('load')" style="font-weight:bold">load</a>
+ファイルまたはディレクトリ '289-bar_truss_tau_0.4.mat' が見つかりません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 161)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',161,0)">行 161</a>)
+data4 = load('289-bar_truss_tau_0.4.mat');  pf4 = data4.Pareto_front;
+} 
+
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+
+Pareto_opt_point =
+
+  107.1398
+  165.0000
+
+nu = 165
+
+Pareto_opt_point =
+
+  105.2772
+  167.5000
+
+nu = 167.5
+
+Pareto_opt_point =
+
+  104.0190
+  170.0000
+
+nu = 170
+
+Pareto_opt_point =
+
+  102.9678
+  172.5000
+
+nu = 172.5
+
+Pareto_opt_point =
+
+  102.0631
+  175.0000
+
+nu = 175
+
+Pareto_opt_point =
+
+  101.2813
+  177.5000
+
+nu = 177.5
+
+Pareto_opt_point =
+
+  100.6085
+  180.0000
+
+nu = 180
+
+Pareto_opt_point =
+
+  100.0331
+  182.5000
+
+nu = 182.5
+
+Pareto_opt_point =
+
+   99.5453
+  185.0000
+
+nu = 185
+
+Pareto_opt_point =
+
+   99.1409
+  187.5000
+
+nu = 187.5
+
+Pareto_opt_point =
+
+   98.8205
+  190.0000
+
+nu = 190
+
+Pareto_opt_point =
+
+   98.6074
+  192.5000
+
+nu = 192.5
+
+Pareto_opt_point =
+
+   98.4976
+  195.0000
+
+nu = 195
+run_and_plot_figure5_6_7_8
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure5_6_7_8', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m', 27)" style="font-weight:bold">run_and_plot_figure5_6_7_8</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure5_6_7_8.m',27,0)">行 27</a>) 内] 
+
+s_mean4 =
+
+   89.7664
+   11.0543
+
+
+s_mean5 =
+
+   -5.4218
+   35.2812
+
+
+s_vcm4 =
+
+   73.4176   21.0437
+   21.0437  107.1457
+
+
+s_vcm5 =
+
+   46.6291  -14.8797
+  -14.8797  147.7961
+
+
+Pareto_opt_point =
+
+  109.6832
+  165.0000
+
+nu = 165
+
+Pareto_opt_point =
+
+  107.3965
+  167.5000
+
+nu = 167.5
+
+Pareto_opt_point =
+
+  106.0906
+  170.0000
+
+nu = 170
+
+Pareto_opt_point =
+
+  105.0118
+  172.5000
+
+nu = 172.5
+
+Pareto_opt_point =
+
+  104.0960
+  175.0000
+
+nu = 175
+
+Pareto_opt_point =
+
+  103.3110
+  177.5000
+
+nu = 177.5
+
+Pareto_opt_point =
+
+  102.6412
+  180.0000
+
+nu = 180
+
+Pareto_opt_point =
+
+  102.0738
+  182.5000
+
+nu = 182.5
+
+Pareto_opt_point =
+
+  101.5981
+  185.0000
+
+nu = 185
+
+Pareto_opt_point =
+
+  101.2061
+  187.5000
+
+nu = 187.5
+
+Pareto_opt_point =
+
+  100.8986
+  190.0000
+
+nu = 190
+
+Pareto_opt_point =
+
+  100.6830
+  192.5000
+
+nu = 192.5
+
+Pareto_opt_point =
+
+  100.5779
+  195.0000
+
+nu = 195
+data3 = load('289-bar_truss_tau_0.3.mat');  pf3 = data3.Pareto_front;
+data4 = load('289-bar_truss_tau_0.4.mat');  pf4 = data4.Pareto_front;
+data5 = load('289-bar_truss_tau_0.5.mat');  pf5 = data5.Pareto_front;
+%
+figure;
+plot(pf3(2,:), pf3(1,:), 'o', ...
+     'MarkerSize',5,'MarkerFaceColor','#0072BD','MarkerEdgeColor','#0072BD'); hold on
+plot(pf4(2,:), pf4(1,:), 's', ...
+     'MarkerSize',5,'MarkerFaceColor','#D95319','MarkerEdgeColor','#D95319');
+plot(pf5(2,:), pf5(1,:), 'v', ...
+     'MarkerSize',5,'MarkerFaceColor','#EDB120','MarkerEdgeColor','#EDB120');
+
+xlim([min(pf3(2,:))-2, max(pf3(2,:))+2]);
+ylim([min(pf3(1,:))-2, max(pf5(1,:))+2]);
+set(gca,'FontName','Times','FontSize',14);
+set(gcf,'renderer','painters'); axis equal
+xlabel('Worst CVaR (J)','Interpreter','latex');
+ylabel('Worst expected value (J)','Interpreter','latex');
+legend({'\tau = 0.3','\tau = 0.4','\tau = 0.5'},'Location','northeast');
+hold off
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+{関数または変数 'plot_sample_figure_2_dist' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 72)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',72,0)">行 72</a>)
+plot_sample_figure_2_dist(ndt, n4dt, vec_f, applied_nodes, mu4, mu5, plot_x_range, plot_y_range)
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+{関数または変数 'min_worst_CVaR' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 112)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',112,0)">行 112</a>)
+seq = ceil( min_worst_CVaR ) : 2.5 : floor( max_worst_CVaR );
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+{関数または変数 'opt_val_max_worst_CVaR' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 120)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',120,0)">行 120</a>)
+Pareto_front = [Pareto_front, [opt_val_max_worst_CVaR; max_worst_CVaR]];
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+{処理は途中で終了しました <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx/subsref')" style="font-weight:bold">インデックス</a>
+
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('rotated_lorentz', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\rotated_lorentz.m', 96)" style="font-weight:bold">rotated_lorentz</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\sets\rotated_lorentz.m',96,0)">行 96</a>)
+    cvx_optpnt.z = reshape( cone( 2, 2, : ), sx );
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_max_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_max_worst_CVaR_uniform_kernel_problem_30.m', 37)" style="font-weight:bold">calc_max_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_max_worst_CVaR_uniform_kernel_problem_30.m',37,0)">行 37</a>)
+            {coeff_q(k) * opt_q(k,i), opt_b(k,i), opt_x(k)} == rotated_lorentz(1);                        % 10
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 109)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',109,0)">行 109</a>)
+[opt_val_max_worst_CVaR_uni, max_worst_CVaR_uni, opt_x_max_worst_CVaR_uni] = calc_max_worst_CVaR_uniform_kernel_problem_30(nm, ndt, vec_f, w_0, tau, h, coeff_q, gamma, matH, dll, params);
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m', 28)" style="font-weight:bold">cvxprob</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m',28,0)">行 28</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_begin', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m', 41)" style="font-weight:bold">cvx_begin</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m',41,0)">行 41</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_min_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m', 3)" style="font-weight:bold">calc_min_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m',3,0)">行 3</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 107)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',107,0)">行 107</a>) 内] 
+
+ans =
+
+     1
+
+{関数または変数 'Pareto_opt_set' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 121)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',121,0)">行 121</a>)
+Pareto_opt_set = [Pareto_opt_set, opt_x_max_worst_CVaR];
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+{関数または変数 'Pareto_opt_set' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 121)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',121,0)">行 121</a>)
+Pareto_opt_set = [Pareto_opt_set, opt_x_max_worst_CVaR];
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+{関数または変数 'Pareto_opt_set' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 118)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',118,0)">行 118</a>)
+    Pareto_opt_set = [Pareto_opt_set, opt_sol];
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+{関数または変数 'opt_x_max_worst_CVaR' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 120)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',120,0)">行 120</a>)
+Pareto_opt_set_uni = [Pareto_opt_set_uni, opt_x_max_worst_CVaR];
+} 
+run_and_plot_figure9_10_11_12
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure9_10_11_12', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m', 30)" style="font-weight:bold">run_and_plot_figure9_10_11_12</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure9_10_11_12.m',30,0)">行 30</a>) 内] 
+
+s_mean4 =
+
+   -1.7685
+  -97.6320
+
+
+s_mean5 =
+
+   96.7227
+ -104.3579
+
+
+s_vcm4 =
+
+  106.5250  -14.5972
+  -14.5972  115.5389
+
+
+s_vcm5 =
+
+   67.5641   -3.1247
+   -3.1247   79.5284
+
+
+ans =
+
+     1
+
+run_and_plot_figure1_2_3_4
+
+s_mean =
+
+   99.4909
+   -0.8099
+
+
+s_vcm =
+
+  156.1459   12.9160
+   12.9160  119.2077
+
+{処理は途中で終了しました <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob/newcnstr')" style="font-weight:bold">cvxprob/newcnstr</a>
+
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxtuple/eq', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxtuple\eq.m', 3)" style="font-weight:bold"> == </a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxtuple\eq.m',3,0)">行 3</a>)
+b = newcnstr( evalin( 'caller', 'cvx_problem', '[]' ), x, y, '==' );
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('solve_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\solve_uniform_kernel_problem_30.m', 36)" style="font-weight:bold">solve_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\solve_uniform_kernel_problem_30.m',36,0)">行 36</a>)
+            {coeff_q(k) * opt_q(k,i), opt_b(k,i), opt_x(k)} == rotated_lorentz(1);         % 10
+
+場所 <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 151)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',151,0)">行 151</a>)
+        [opt_val, opt_sol, ~] = solve_uniform_kernel_problem_30(nm, ndt, vec_f, w_0, tau, h, coeff_q, gamma, nu/10, matH, dll, params);
+} 
+run_and_plot_figure1_2_3_4
+
+s_mean =
+
+   99.4909
+   -0.8099
+
+
+s_vcm =
+
+  156.1459   12.9160
+   12.9160  119.2077
+
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m', 28)" style="font-weight:bold">cvxprob</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m',28,0)">行 28</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_begin', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m', 41)" style="font-weight:bold">cvx_begin</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m',41,0)">行 41</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_min_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m', 3)" style="font-weight:bold">calc_min_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m',3,0)">行 3</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 91)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',91,0)">行 91</a>) 内] 
+run_and_plot_figure1_2_3_4
+{次を使用中のエラー: exportgraphics
+'destination' の値は無効です。 出力ファイル 'figures\figure_1.eps' を作成できません。No such file or
+directory
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 41)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',41,0)">行 41</a>)
+    exportgraphics(gcf, fullfile('figures','figure_1.eps'), 'ContentType','vector');
+} 
+run_and_plot_figure1_2_3_4
+
+s_mean =
+
+   99.4909
+   -0.8099
+
+
+s_vcm =
+
+  156.1459   12.9160
+   12.9160  119.2077
+
+data3 = load('2-bar_truss_tau_0.3.mat');  pf3 = data3.Pareto_front;
+data4 = load('2-bar_truss_tau_0.4.mat');  pf4 = data4.Pareto_front;
+data5 = load('2-bar_truss_tau_0.5.mat');  pf5 = data5.Pareto_front;
+%
+figure;
+plot(pf3(2,:), pf3(1,:), 'o', ...
+     'MarkerSize',5,'MarkerFaceColor','#0072BD','MarkerEdgeColor','#0072BD'); hold on
+plot(pf4(2,:), pf4(1,:), 's', ...
+     'MarkerSize',5,'MarkerFaceColor','#D95319','MarkerEdgeColor','#D95319');
+plot(pf5(2,:), pf5(1,:), 'v', ...
+     'MarkerSize',5,'MarkerFaceColor','#EDB120','MarkerEdgeColor','#EDB120');
+%
+xlim([min(pf3(2,:))-2, max(pf3(2,:))+2]);
+ylim([min(pf3(1,:))-2, max(pf5(1,:))+2]);
+set(gca,'FontName','Times','FontSize',14);
+set(gcf,'renderer','painters'); axis equal
+xlabel('Worst CVaR (J)','Interpreter','latex');
+ylabel('Worst expected value (J)','Interpreter','latex');
+legend({'\tau = 0.3','\tau = 0.4','\tau = 0.5'},'Location','northeast');
+hold off
+run_and_plot_figure1_2_3_4
+{次を使用中のエラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('fprintf')" style="font-weight:bold">fprintf</a>
+ファイルの識別子が無効です。有効なファイルの識別子を生成するには fopen を使用してください。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('member_sp', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m', 158)" style="font-weight:bold">member_sp</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m',158,0)">行 158</a>)
+        fprintf(fid, ' %g %g \n', irr(i,1), irr(i,2));
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 35)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',35,0)">行 35</a>)
+[dll,matH,coord_x,ir,irr,ird,Idx] = member_sp(nx,ny);
+} 
+run_and_plot_figure1_2_3_4
+
+s_mean =
+
+   99.4909
+   -0.8099
+
+
+s_vcm =
+
+  156.1459   12.9160
+   12.9160  119.2077
+

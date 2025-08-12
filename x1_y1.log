@@ -1,0 +1,111 @@
+{位置 1 のインデックスが配列範囲を超えています。インデックスは 3 を超えてはなりません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('member_sp', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m', 73)" style="font-weight:bold">member_sp</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m',73,0)">行 73</a>)
+        ir(i,j+2) = ird(irr(i,2), j);
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 30)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',30,0)">行 30</a>)
+[dll,matH,coord_x,ir,irr,ird,Idx] = member_sp(nx,ny);
+} 
+run_and_plot_figure1_2_3_4
+[警告: ファイルが見つからないかアクセスが許可されていません] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 22)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',22,0)">行 22</a>) 内] 
+{位置 1 のインデックスが配列範囲を超えています。インデックスは 3 を超えてはなりません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('member_sp', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m', 73)" style="font-weight:bold">member_sp</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m',73,0)">行 73</a>)
+        ir(i,j+2) = ird(irr(i,2), j);
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 30)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',30,0)">行 30</a>)
+[dll,matH,coord_x,ir,irr,ird,Idx] = member_sp(nx,ny);
+} 
+run_and_plot_figure1_2_3_4
+{位置 1 のインデックスが配列範囲を超えています。インデックスは 3 を超えてはなりません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('member_sp', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m', 73)" style="font-weight:bold">member_sp</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m',73,0)">行 73</a>)
+        ir(i,j+2) = ird(irr(i,2), j);
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 30)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',30,0)">行 30</a>)
+[dll,matH,coord_x,ir,irr,ird,Idx] = member_sp(nx,ny);
+} 
+% ---------- デバッグ用ダンプ ----------
+[nx,ny] = deal(1,1);
+[dll,matH,coord_x,ir,irr,ird,Idx] = member_sp(nx,ny);
+{位置 1 のインデックスが配列範囲を超えています。インデックスは 3 を超えてはなりません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('member_sp', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m', 73)" style="font-weight:bold">member_sp</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\member_sp.m',73,0)">行 73</a>)
+        ir(i,j+2) = ird(irr(i,2), j);
+} 
+delete('data\1_1_irr.dat');
+run_and_plot_figure1_2_3_4
+[警告: A non-empty cvx problem already exists in this scope.
+   It is being overwritten.] 
+[> <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvxprob', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m', 28)" style="font-weight:bold">cvxprob</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\lib\@cvxprob\cvxprob.m',28,0)">行 28</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('cvx_begin', 'C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m', 41)" style="font-weight:bold">cvx_begin</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\cvx\commands\cvx_begin.m',41,0)">行 41</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('calc_min_worst_CVaR_uniform_kernel_problem_30', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m', 3)" style="font-weight:bold">calc_min_worst_CVaR_uniform_kernel_problem_30</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\calc_min_worst_CVaR_uniform_kernel_problem_30.m',3,0)">行 3</a>) 内
+<a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 102)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',102,0)">行 102</a>) 内] 
+ =================================================
+ ==  Min. expectation under CVaR cstr and vol (compliance of truss). >>> 
+   ------ 
+   #member = 2  #DOF = 2 
+{関数または変数 'opt_x' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 116)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',116,0)">行 116</a>)
+    opt_x(1)*100 );
+} 
+run_and_plot_figure1_2_3_4
+ =================================================
+ ==  Min. expectation under CVaR cstr and vol (compliance of truss). >>> 
+   ------ 
+   #member = 2  #DOF = 2 
+   opt. sol. 1  = 741.719628 mm^2(with scaling) 
+   opt. sol. 2  = 182.631731 mm^2 (with scaling) 
+   worst expected value  = 1127.353275 J(with scaling) 
+   worst CVaR value = 1122.316190 J(with scaling) 
+ =================================================
+{関数または変数 'opt_x' が認識されません。
+
+エラー: <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_and_plot_figure1_2_3_4', 'C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m', 129)" style="font-weight:bold">run_and_plot_figure1_2_3_4</a> (<a href="matlab: opentoline('C:\Users\MEIP-users\Documents\MATLAB\OptE\run_and_plot_figure1_2_3_4.m',129,0)">行 129</a>)
+draw_cs(coord_x, irr, opt_x);
+} 
+run_and_plot_figure1_2_3_4
+ =================================================
+ ==  Min. expectation under CVaR cstr and vol (compliance of truss). >>> 
+   ------ 
+   #member = 2  #DOF = 2 
+   opt. sol. 1  = 741.719628 mm^2(with scaling) 
+   opt. sol. 2  = 182.631731 mm^2 (with scaling) 
+   worst expected value  = 1127.353275 J(with scaling) 
+   worst CVaR value = 1122.316190 J(with scaling) 
+ =================================================
+main_6_1_1___5_7
+ =================================================
+ ==  Min. expectation under CVaR cstr and vol (compliance of truss). >>> 
+   ------ 
+   #member = 2  #DOF = 2 
+   opt. sol. 1  = 823.635912 mm^2(with scaling) 
+   opt. sol. 2  = 124.708233 mm^2 (with scaling) 
+   worst expected value  = 71.626161 J(with scaling) 
+   worst CVaR value = 119.989557 J(with scaling) 
+ =================================================
+plot_figure_2_4
+
+ans =
+
+   98.0238   -0.4919
+
+
+ans =
+
+  153.9500   61.8427
+   61.8427  106.7583
+
+run_and_plot_figure1_2_3_4
+ =================================================
+ ==  Min. expectation under CVaR cstr and vol (compliance of truss). >>> 
+   ------ 
+   #member = 2  #DOF = 2 
+   opt. sol. 1  = 741.719628 mm^2(with scaling) 
+   opt. sol. 2  = 182.631731 mm^2 (with scaling) 
+   worst expected value  = 1127.353275 J(with scaling) 
+   worst CVaR value = 1122.316190 J(with scaling) 
+ =================================================
+run_and_plot_figure6_7_8
